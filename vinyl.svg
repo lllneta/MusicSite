@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Illustration of a vinyl record">
+  <circle cx="200" cy="200" r="190" fill="#14171b"/>
+  <g fill="none" stroke="#2b3440" stroke-width="2">
+    <circle cx="200" cy="200" r="175"/><circle cx="200" cy="200" r="160"/><circle cx="200" cy="200" r="145"/>
+    <circle cx="200" cy="200" r="130"/><circle cx="200" cy="200" r="115"/><circle cx="200" cy="200" r="100"/>
+  </g>
+  <path d="M200 200 L330 60 A190 190 0 0 1 380 160 Z" fill="#ffffff" opacity=".06"/>
+  <circle cx="200" cy="200" r="72" fill="#f2c230"/>
+  <circle cx="200" cy="200" r="60" fill="none" stroke="#171a1f" stroke-width="3"/>
+  <text x="200" y="196" text-anchor="middle" font-family="Impact,Arial Narrow,sans-serif" font-size="30" fill="#171a1f">DETROIT</text>
+  <text x="200" y="224" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#171a1f">SIDE A &#8226; 33&#8531; RPM</text>
+  <circle cx="200" cy="200" r="7" fill="#e4e6e9"/>
+</svg>
